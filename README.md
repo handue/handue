@@ -11,7 +11,6 @@ Software Engineer passionate about building innovative applications and solution
 | [Somnibeat](https://github.com/handue/somnibeat) | Overnight sleep report from heartbeat intervals, tested on recordings the models never saw. Best AI Data & Prediction Project at the Global AI Builder's Challenge (636 participants). Research prototype, not a diagnostic tool. [Live demo](https://handue.github.io/somnibeat/) |
 | [Fairhold](https://github.com/handue/fairhold) | Charity silent auctions with a PayPal hold. Glim, an AI bidding agent, bids inside the guest's limits, and code enforces those limits. |
 | [HeyNavi](https://github.com/handue/heynavi) | Voice-first AI companion for blind and low-vision people. It keeps watching through the camera and speaks up when something could get in the way. |
-| [AirTrace](https://github.com/handue/airtrace) | PM2.5 forecasts and pollution source estimates for 90 cities, built by correcting a global air-quality model with machine learning. [Live site](https://handue.github.io/airtrace/) |
 | [Plumb](https://github.com/handue/plumb) | Offline-first site visit capture for inspectors. Gemini Nano runs on the device, Gemini runs in the cloud, and Firebase AI Logic hybrid inference switches between them. |
 
 ## 🛠️ Tech Stack
